@@ -9,7 +9,7 @@ Join Mark as he shows you a practical, no-BS intro to Azure from the perspective
 * Source Code - none
 
 ### Resources:
-* [Documentation Center](http://azure.microsoft.com/en-us/documentation/)
+* [Documentation Center](https://learn.microsoft.com/en-us/azure/)
 * [Azure Friday on CH9](http://channel9.msdn.com/Shows/Azure-Friday)
 * [Get Started Videos](http://azure.microsoft.com/en-us/get-started/)
 * [Azure on GitHub](https://github.com/Azure)
@@ -19,8 +19,8 @@ Join Mark as he shows you a practical, no-BS intro to Azure from the perspective
 1. [Logical Advantage Charlotte Tech Talks](https://youtu.be/asCB_SgBxFM?list=PL3tIxxFbTFIb93_xUncw2qwYgZUcBpX1C) on November 18, 2014 @ 11:30 AM
 
 ### Presentations:
-1. [Atlanta Code Camp 2014](http://www.atlantacodecamp.com/) on October 11th, 2014 @ 3:50 PM
-2. [Raleigh Code Camp 2014](http://codecamp.org/Raleigh) on November 8, 2014 @ 2:45 PM
+1. Atlanta Code Camp 2014 on October 11th, 2014 @ 3:50 PM
+2. [Raleigh Code Camp 2014](https://web.archive.org/web/20140604132941/http://codecamp.org/Raleigh) on November 8, 2014 @ 2:45 PM
 3. [Logical Advantage Charlotte Tech Talks](http://www.meetup.com/Logical-Advantage-Charlotte-Tech-Talks/events/212238972/) on November 18, 2014 @ 11:30 AM
 
 ### Inspiration:

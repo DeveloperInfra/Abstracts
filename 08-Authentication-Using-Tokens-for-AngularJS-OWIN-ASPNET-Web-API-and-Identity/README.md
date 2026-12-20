@@ -3,13 +3,13 @@
 Are you interested in learning how to authenticate users in single page applications using a token based approach? Join Mark as he shows you a SPA using AngularJS for the front-end and ASP.NET Web API, OWIN middleware, and ASP.NET Identity for the back-end. We will dig into enabling OAuth Refresh Tokens. And finally share lessons learned from a real enterprise application.
 
 ### Downloads:
-* Slides from CodeStock - [https://speakerdeck.com/developerinfra/authentication-using-tokens-for-angularjs-owin-asp-dot-net-web-api-and-identity](https://speakerdeck.com/developerinfra/authentication-using-tokens-for-angularjs-owin-asp-dot-net-web-api-and-identity)
-* Slides from Logical Advantage Charlotte Tech Talks - [https://speakerdeck.com/developerinfra/authentication-using-tokens-for-angularjs-owin-asp-dot-net-web-api-and-identity-for-logical-advantage-charlotte-tech-talks](https://speakerdeck.com/developerinfra/authentication-using-tokens-for-angularjs-owin-asp-dot-net-web-api-and-identity-for-logical-advantage-charlotte-tech-talks)
+* Slides from CodeStock - [PDF](CodeStock-2015/Authentication%20Using%20Tokens%20for%20AngularJS%2C%20OWIN%2C%20ASP.NET%20Web%20API%20%26%20Identity.pdf) | [PowerPoint](CodeStock-2015/Authentication%20Using%20Tokens%20for%20AngularJS%2C%20OWIN%2C%20ASP.NET%20Web%20API%20%26%20Identity.pptx)
+* Slides from Logical Advantage Charlotte Tech Talks - [PDF](LogicalAdvantageCharlotteTechTalks/Authentication%20Using%20Tokens%20for%20AngularJS%2C%20OWIN%2C%20ASP.NET%20Web%20API%20%26%20Identity%20-%20LA.pdf) | [PowerPoint](LogicalAdvantageCharlotteTechTalks/Authentication%20Using%20Tokens%20for%20AngularJS%2C%20OWIN%2C%20ASP.NET%20Web%20API%20%26%20Identity%20-%20LA.pptx)
 * Source Code - See Resources below.
 
 ### Resources:
 * [Fiddler](http://www.telerik.com/fiddler)
-* [Token Based Authentication using ASP.NET Web API 2, Owin, and Identity](http://bitoftech.net/2014/06/01/token-based-authentication-asp-net-web-api-2-owin-asp-net-identity/)
+* [Token Based Authentication using ASP.NET Web API 2, Owin, and Identity](https://bitoftech.net/2014/06/01/token-based-authentication-asp-net-web-api-2-owin-asp-net-identity/)
 * [Overview of Custom Storage Providers for ASP.NET Identity](http://www.asp.net/identity/overview/extensibility/overview-of-custom-storage-providers-for-aspnet-identity)
 * [OWIN Mixed Authentication](https://github.com/MohammadYounes/Owin-MixedAuth)
 

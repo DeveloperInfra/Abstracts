@@ -14,7 +14,7 @@ And still more: Come help us set meeting topics for the rest of the year. Help u
 
 ### Resources:
 * [LinkSys Cable/DSL hub (product BEFSR41)](http://www.LinkSys.com/)
-* [Gibson Research Center (Shields UP! And OptOut)](http://www.grc.com/)
+* [Gibson Research Center (Shields UP! And OptOut)](https://www.grc.com/)
 * [Zone Labs, Inc. (Zone Alarm software firewall)](https://www.ZoneLabs.com/)
 
 ### Recordings:
