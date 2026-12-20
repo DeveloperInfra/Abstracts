@@ -3,7 +3,7 @@
 Building a code camp website from scratch in ASP.NET MVC with Linq to SQL is actually a lot harder than it sounds. It’s particularly difficult when you don't know much about MVC or Linq to SQL. On top of that, you have likely long forgotten how to work with some of the most basic HTML form objects after working for years with ASP.NET server controls. (We have been spoiled!) In this session, we will deconstruct a real-world ASP.NET MVC application. We will review the Models, Views, and Controllers being used by the code camp website and the challenges encountered as it was being built. Doing so will help you learn one approach to building your own ASP.NET MVC website.
 
 ### Downloads:
-* Slides - [https://speakerdeck.com/developerinfra/deconstructing-an-asp-dot-net-mvc-website](https://speakerdeck.com/developerinfra/deconstructing-an-asp-dot-net-mvc-website)
+* Slides - [PDF](Deconstructing%20an%20ASP.NET%20MVC%20Website.pdf)
 * Source Code - ...
 
 ### Resources:

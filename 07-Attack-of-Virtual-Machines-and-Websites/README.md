@@ -5,7 +5,7 @@ One day we woke up and our industry was under attack! The battle line drawn with
 Join Mark as he shows you a practical, no-BS intro to Azure from the perspective of a web developer. With the ability to run both Windows and Linux, you can deploy websites in .NET, Node.js, Java, PHP, Python and more. Push with Git, fire up a thousand VMs, and do it all from the command line. It's a whole new game and a whole new Cloud.
 
 ### Downloads:
-* Slides - [https://speakerdeck.com/developerinfra/attack-of-virtual-machines-and-websites](https://speakerdeck.com/developerinfra/attack-of-virtual-machines-and-websites)
+* Slides - [PDF](Attack%20of%20Virtual%20Machines%20and%20Websites.pdf)
 * Source Code - none
 
 ### Resources:

@@ -6,7 +6,7 @@ Most modern applications need security. Enter OpenID Connect and OAuth 2.0. Thes
 * Slides from CodeStock - [PDF](CodeStock-2016/Authentication%20Using%20OpenID%20Connect%20and%20OAuth2%20-%20CodeStock.pdf) | [PowerPoint](CodeStock-2016/Authentication%20Using%20OpenID%20Connect%20and%20OAuth2%20-%20CodeStock.pptx)
 * Slides from Charlotte ALT.NET - [PDF](Charlotte-ALT-NET/Authentication%20Using%20OpenID%20Connect%20and%20OAuth2%20-%20AltNet.pdf) | [PowerPoint](Charlotte-ALT-NET/Authentication%20Using%20OpenID%20Connect%20and%20OAuth2%20-%20AltNet.pptx)
 * Slides from Atlanta Code Camp - [PDF](Atlanta-Code-Camp/Authentication%20Using%20OpenID%20Connect%20and%20OAuth2%20-%20Atlanta.pdf) | [PowerPoint](Atlanta-Code-Camp/Authentication%20Using%20OpenID%20Connect%20and%20OAuth2%20-%20Atlanta.pptx)
-* Slides from Logical Advantage Charlotte Tech Talks - [https://speakerdeck.com/developerinfra/authentication-using-openid-connect-and-oauth2-logical-advantage-charlotte-tech-talks](https://speakerdeck.com/developerinfra/authentication-using-openid-connect-and-oauth2-logical-advantage-charlotte-tech-talks)
+* Slides from Logical Advantage Charlotte Tech Talks - [PDF](LogicalAdvantageCharlotteTechTalks/Authentication%20Using%20OpenID%20Connect%20and%20OAuth2%20-%20LA.pdf)
 * Source Code
   * [AngularJS Application](https://github.com/DeveloperInfra/IdentityServer3.Samples/tree/angular/source/JavaScript%20Walkthrough) (My future contribution to the IdentityServer community.)
   * [JavaScript Walkthrough](https://github.com/DeveloperInfra/IdentityServer3.Samples/tree/master/source/JavaScript%20Walkthrough)

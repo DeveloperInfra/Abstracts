@@ -3,7 +3,7 @@
 You can build Windows Store Apps with the JavaScript with HTML5 and Cascading Style Sheets (CSS) template, and reuse your existing jQuery skills and code. But should you? How is an app different from a website? In this session, I’ll answer these questions and also share some best tips and pragmatic advice for using jQuery in Windows Store apps.
 
 ### Downloads:
-* Slides - [https://speakerdeck.com/developerinfra/using-jquery-to-build-windows-store-apps](https://speakerdeck.com/developerinfra/using-jquery-to-build-windows-store-apps)
+* Slides - [PDF](Using%20jQuery%20To%20Build%20Windows%20Store%20Apps.pdf)
 * Source Code
   * [https://github.com/DeveloperInfra/HelloWorld-Win8-UsingJQuery](https://github.com/DeveloperInfra/HelloWorld-Win8-UsingJQuery)
   * [https://github.com/DeveloperInfra/todo-poc](https://github.com/DeveloperInfra/todo-poc)
