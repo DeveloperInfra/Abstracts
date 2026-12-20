@@ -56,11 +56,9 @@
     })();
   </script>
   <style>
-    /* No author sidebar here, so let the content use the full width. */
-    .abstracts .page { float: none; width: 100%; padding-inline-end: 0; }
     /* The main site's search button makes room for this one; there's no search here. */
     .abstracts .theme__toggle { margin-left: 0; }
-    .abstracts .breadcrumbs { display: block; margin-top: 1.5em; }
+    .abstracts .breadcrumbs { display: block; margin: 0 0 1em; padding: 0; max-width: none; }
     .abstracts .breadcrumbs ol { display: block; float: none; width: auto; margin: 0; padding: 0; }
     .abstracts .breadcrumbs li { display: inline; }
   </style>
@@ -97,17 +95,18 @@
   </div>
 
   <div id="main" role="main">
-    <nav class="breadcrumbs" aria-label="Breadcrumbs">
-      <ol>
-        <li><a href="/speak/">Speaker</a></li>
-        <li class="current">
-          <span class="sep">/</span>
-          {% if is_home %}Abstracts{% else %}<a href="{{ '/' | relative_url }}">Abstracts</a>{% endif %}
-        </li>
-      </ol>
-    </nav>
+    {% include sidebar.html %}
     <article class="page">
       <div class="page__inner-wrap">
+        <nav class="breadcrumbs" aria-label="Breadcrumbs">
+          <ol>
+            <li><a href="/speak/">Speaker</a></li>
+            <li class="current">
+              <span class="sep">/</span>
+              {% if is_home %}Abstracts{% else %}<a href="{{ '/' | relative_url }}">Abstracts</a>{% endif %}
+            </li>
+          </ol>
+        </nav>
         <section class="page__content">
           {{ content }}
         </section>
