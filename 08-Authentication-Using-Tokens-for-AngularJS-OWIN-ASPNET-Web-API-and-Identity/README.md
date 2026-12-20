@@ -3,8 +3,8 @@
 Are you interested in learning how to authenticate users in single page applications using a token based approach? Join Mark as he shows you a SPA using AngularJS for the front-end and ASP.NET Web API, OWIN middleware, and ASP.NET Identity for the back-end. We will dig into enabling OAuth Refresh Tokens. And finally share lessons learned from a real enterprise application.
 
 ### Downloads:
-* Slides from CodeStock - [PDF](CodeStock-2015/Authentication%20Using%20Tokens%20for%20AngularJS%2C%20OWIN%2C%20ASP.NET%20Web%20API%20%26%20Identity.pdf) | [PowerPoint](CodeStock-2015/Authentication%20Using%20Tokens%20for%20AngularJS%2C%20OWIN%2C%20ASP.NET%20Web%20API%20%26%20Identity.pptx)
-* Slides from Logical Advantage Charlotte Tech Talks - [PDF](LogicalAdvantageCharlotteTechTalks/Authentication%20Using%20Tokens%20for%20AngularJS%2C%20OWIN%2C%20ASP.NET%20Web%20API%20%26%20Identity%20-%20LA.pdf) | [PowerPoint](LogicalAdvantageCharlotteTechTalks/Authentication%20Using%20Tokens%20for%20AngularJS%2C%20OWIN%2C%20ASP.NET%20Web%20API%20%26%20Identity%20-%20LA.pptx)
+* Slides from CodeStock - [PDF](CodeStock-2015/Authentication%20Using%20Tokens%20for%20AngularJS%2C%20OWIN%2C%20ASP.NET%20Web%20API%20%26%20Identity.pdf) · [PowerPoint](CodeStock-2015/Authentication%20Using%20Tokens%20for%20AngularJS%2C%20OWIN%2C%20ASP.NET%20Web%20API%20%26%20Identity.pptx)
+* Slides from Logical Advantage Charlotte Tech Talks - [PDF](LogicalAdvantageCharlotteTechTalks/Authentication%20Using%20Tokens%20for%20AngularJS%2C%20OWIN%2C%20ASP.NET%20Web%20API%20%26%20Identity%20-%20LA.pdf) · [PowerPoint](LogicalAdvantageCharlotteTechTalks/Authentication%20Using%20Tokens%20for%20AngularJS%2C%20OWIN%2C%20ASP.NET%20Web%20API%20%26%20Identity%20-%20LA.pptx)
 * Source Code - See Resources below.
 
 ### Resources:

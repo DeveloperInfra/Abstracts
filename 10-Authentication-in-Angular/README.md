@@ -2,7 +2,7 @@
 
 Most modern applications require security. However, single page applications (SPAs) introduce unique challenges when it comes to authentication. In general, traditional session-based authentication isn't a good fit for stateless SPAs. A better approach is to use OAuth tokens provided by a security token service. In this talk, we are going to look at how to build Angular applications that use token-based authentication. Our security token service will be running IdentityServer, an OpenID Connect provider and OAuth 2.0 server framework for ASP.NET.
 
-> ##[End of IdentityServer3 Maintenance](https://web.archive.org/web/20190826082936/https://leastprivilege.com/2017/11/06/end-of-identityserver3-maintenance/)
+> ## [End of IdentityServer3 Maintenance](https://web.archive.org/web/20190826082936/https://leastprivilege.com/2017/11/06/end-of-identityserver3-maintenance/)
 > <p>On November 5, 2017, IdentityServer made the decision to stop development and maintenance of IdentityServer3. This has a couple of reasons:</p>
 > - IdentityServer4 is the better OpenID Connect and OAuth 2 implementation in every aspect
 > - ASP.NET Core 2 is now a mature platform
@@ -11,10 +11,10 @@ Most modern applications require security. However, single page applications (SP
 > <p>Security vulnerabilities will be fixed ASAP of course. Please disclose them responsibly.</p>
 
 ### Downloads:
-* Slides from CodeStock - [PDF](CodeStock-2017/Authentication%20in%20Angular%20-%20CodeStock.pdf) | [PowerPoint](CodeStock-2017/Authentication%20in%20Angular%20-%20CodeStock.pptx)
-* Slides from Enterprise Developers Guild - [PDF](Enterprise-Developers-Guild/Authentication%20in%20Angular%20-%20Guild.pdf) | [PowerPoint](Enterprise-Developers-Guild/Authentication%20in%20Angular%20-%20Guild.pptx)
-* Slides from Atlanta Code Camp - [PDF](Atlanta-Code-Camp/Authentication%20in%20Angular%20-%20Atlanta.pdf) | [PowerPoint](Atlanta-Code-Camp/Authentication%20in%20Angular%20-%20Atlanta.pptx)
-* Slides from Triangle .NET User Group - [PDF](Trinug/Authentication%20in%20Angular%20-%20Trinug.pdf) | [PowerPoint](Trinug/Authentication%20in%20Angular%20-%20Trinug.pptx)
+* Slides from CodeStock - [PDF](CodeStock-2017/Authentication%20in%20Angular%20-%20CodeStock.pdf) · [PowerPoint](CodeStock-2017/Authentication%20in%20Angular%20-%20CodeStock.pptx)
+* Slides from Enterprise Developers Guild - [PDF](Enterprise-Developers-Guild/Authentication%20in%20Angular%20-%20Guild.pdf) · [PowerPoint](Enterprise-Developers-Guild/Authentication%20in%20Angular%20-%20Guild.pptx)
+* Slides from Atlanta Code Camp - [PDF](Atlanta-Code-Camp/Authentication%20in%20Angular%20-%20Atlanta.pdf) · [PowerPoint](Atlanta-Code-Camp/Authentication%20in%20Angular%20-%20Atlanta.pptx)
+* Slides from Triangle .NET User Group - [PDF](Trinug/Authentication%20in%20Angular%20-%20Trinug.pdf) · [PowerPoint](Trinug/Authentication%20in%20Angular%20-%20Trinug.pptx)
 * Source Code
   * [Angular Applications](https://github.com/DeveloperInfra/IdentityServer3.Samples/tree/angular/source/JavaScript%20Walkthrough) (My future contribution to the IdentityServer community.)
 
