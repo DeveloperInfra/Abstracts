@@ -5,7 +5,7 @@
 title: "Abstracts"
 description: "Abstracts, slides, and resources for every talk Mark A. Wilson has given since 2000."
 author: "Mark A. Wilson"
-url: "https://www.developerinfra.com"
+url: "https://developerinfra.github.io" # temporary: back to "https://www.developerinfra.com" once DNSimple is fixed
 baseurl: "/Abstracts"
 lang: "en-US"
 markdown: kramdown
