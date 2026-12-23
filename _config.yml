@@ -18,9 +18,17 @@ plugins:
   - jekyll-titles-from-headings  # page title from the first heading
   - jekyll-relative-links        # links to .md files become page links
   - jekyll-seo-tag
+  - jekyll-sitemap               # not on by default; writes sitemap.xml for search engines
 
 titles_from_headings:
   strip_title: false
+
+# Keep unfinished session proposals out of the sitemap
+defaults:
+  - scope:
+      path: "00-Drafts"
+    values:
+      sitemap: false
 
 exclude:
   - LICENSE
