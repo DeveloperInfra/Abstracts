@@ -1,8 +1,6 @@
 Mark A. Wilson
 --------------
 
-Software craftsman, consultant and agile .NET/JavaScript web developer. User group leader and event planner. Loving husband, dog foster, and Disney aficionado.
+Mark A. Wilson is a Senior Software Engineer in Charlotte, NC, who builds web applications with AI, .NET Core, Angular/JS, and cloud computing. He has been a professional developer since 1998, most recently spending seven years at DUAL North America. He is a longtime speaker and a former organizer of the Enterprise Developers Guild.
 
-Mark specializes in cloud computing and web application development. He is a Senior Developer at Logical Advantage in Charlotte, NC. A self-motivated, energetic team leader able to quickly learn new technologies and tools. Experienced in all phases of the agile software development methodology. Committed to providing the highest level of customer service and satisfaction.
-
-Mark lives with his wife and a house full of dogs, most of them being foster dogs. Hobbies include helping his wife with her non-profit animal rescue, promoting the development community, and everything Disney. Learn more about Mark at [www.DeveloperInfra.com](https://www.developerinfra.com/) or follow him on Twitter [@DeveloperInfra](http://twitter.com/DeveloperInfra).
+Mark lives with his wife and a houseful of rescue pups. He supports her non-profit animal rescue and recharges on sandy beaches with crystal-clear waters. Learn more at [www.developerinfra.com](https://www.developerinfra.com/) or follow him on X [@DeveloperInfra](https://x.com/DeveloperInfra).
