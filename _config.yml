@@ -10,6 +10,10 @@ baseurl: "/Abstracts"
 lang: "en-US"
 markdown: kramdown
 
+# Visitor stats: CODE in https://CODE.goatcounter.com. Empty means off.
+# Same account as the main site, which has the same setting.
+goatcounter: ""
+
 # Enabled by default on GitHub Pages; listed so local builds match.
 plugins:
   - jekyll-optional-front-matter # pages without front matter
