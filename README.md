@@ -3,7 +3,7 @@ Abstracts
 
 A repository of talk abstracts and session proposals I plan to submit or have already given. Each talk's folder has its abstract, slides, resources, and the events where I presented it.
 
-### Talks
+## Talks
 
 | Talk | First given |
 |------|-------------|
